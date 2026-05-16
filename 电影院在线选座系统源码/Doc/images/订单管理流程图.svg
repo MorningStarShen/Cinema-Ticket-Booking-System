@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500">
+  <defs>
+    <style>
+      .start-end { fill: #FFCDD2; stroke: #C62828; stroke-width: 2; }
+      .process { fill: #BBDEFB; stroke: #1565C0; stroke-width: 2; }
+      .decision { fill: #FFF9C4; stroke: #F9A825; stroke-width: 2; }
+      .io { fill: #C8E6C9; stroke: #2E7D32; stroke-width: 2; }
+      .text { font-family: SimHei, Arial; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+      .line { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- 开始 -->
+  <ellipse cx="250" cy="30" rx="50" ry="20" class="start-end"/>
+  <text x="250" y="30" class="text">开始</text>
+  <line x1="250" y1="50" x2="250" y2="70" class="line"/>
+  
+  <!-- 进入订单管理 -->
+  <rect x="170" y="80" width="160" height="40" class="process" rx="5"/>
+  <text x="250" y="100" class="text">进入订单管理页面</text>
+  <line x1="250" y1="120" x2="250" y2="140" class="line"/>
+  
+  <!-- 显示订单列表 -->
+  <rect x="170" y="150" width="160" height="40" class="process" rx="5"/>
+  <text x="250" y="170" class="text">显示订单列表</text>
+  <line x1="250" y1="190" x2="250" y2="210" class="line"/>
+  
+  <!-- 选择操作 -->
+  <polygon points="250,220 330,270 250,320 170,270" class="decision"/>
+  <text x="250" y="265" class="text">选择</text>
+  <text x="250" y="280" class="text">操作</text>
+  
+  <!-- 搜索分支 -->
+  <line x1="170" y1="270" x2="80" y2="270" class="line"/>
+  <text x="125" y="260" class="text">搜索</text>
+  <polygon points="20,310 80,280 140,310 80,340" class="io"/>
+  <text x="80" y="310" class="text">输入关键字</text>
+  <line x1="80" y1="270" x2="80" y2="280" class="line"/>
+  <line x1="80" y1="340" x2="80" y2="400" class="line"/>
+  
+  <!-- 取消分支 -->
+  <line x1="250" y1="320" x2="250" y2="350" class="line"/>
+  <text x="260" y="335" class="text">取消</text>
+  <rect x="190" y="360" width="120" height="40" class="process" rx="5"/>
+  <text x="250" y="380" class="text">更新订单状态</text>
+  <line x1="250" y1="400" x2="250" y2="420" class="line"/>
+  
+  <!-- 导出分支 -->
+  <line x1="330" y1="270" x2="420" y2="270" class="line"/>
+  <text x="375" y="260" class="text">导出</text>
+  <rect x="360" y="320" width="120" height="40" class="process" rx="5"/>
+  <text x="420" y="340" class="text">生成Excel文件</text>
+  <line x1="420" y1="270" x2="420" y2="320" class="line"/>
+  <line x1="420" y1="360" x2="420" y2="420" class="line"/>
+  
+  <!-- 汇合 -->
+  <line x1="80" y1="420" x2="420" y2="420" class="line"/>
+  <line x1="250" y1="420" x2="250" y2="440" class="line"/>
+  
+  <!-- 结束 -->
+  <ellipse cx="250" cy="460" rx="50" ry="20" class="start-end"/>
+  <text x="250" y="460" class="text">结束</text>
+</svg>

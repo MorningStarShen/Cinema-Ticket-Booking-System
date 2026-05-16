@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450">
+  <defs>
+    <style>
+      .layer { stroke: #333; stroke-width: 2; rx: 10; }
+      .layer1 { fill: #E3F2FD; }
+      .layer2 { fill: #FFF3E0; }
+      .layer3 { fill: #E8F5E9; }
+      .layer4 { fill: #FCE4EC; }
+      .box { fill: white; stroke: #666; stroke-width: 1; }
+      .text { font-family: SimHei, Arial; font-size: 14px; text-anchor: middle; dominant-baseline: middle; }
+      .text-title { font-family: SimHei, Arial; font-size: 16px; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .arrow { stroke: #333; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- 表示层 -->
+  <rect x="50" y="30" width="500" height="80" class="layer layer1" rx="10"/>
+  <text x="300" y="50" class="text-title">表示层（Web浏览器）</text>
+  <rect x="80" y="65" width="100" height="35" class="box" rx="5"/>
+  <text x="130" y="82" class="text">登录注册</text>
+  <rect x="200" y="65" width="100" height="35" class="box" rx="5"/>
+  <text x="250" y="82" class="text">电影浏览</text>
+  <rect x="320" y="65" width="100" height="35" class="box" rx="5"/>
+  <text x="370" y="82" class="text">选座购票</text>
+  <rect x="440" y="65" width="100" height="35" class="box" rx="5"/>
+  <text x="490" y="82" class="text">订单管理</text>
+  
+  <line x1="300" y1="110" x2="300" y2="140" class="arrow"/>
+  
+  <!-- 业务逻辑层 -->
+  <rect x="50" y="150" width="500" height="80" class="layer layer2" rx="10"/>
+  <text x="300" y="170" class="text-title">业务逻辑层（ASP.NET）</text>
+  <rect x="80" y="185" width="100" height="35" class="box" rx="5"/>
+  <text x="130" y="202" class="text">用户管理</text>
+  <rect x="200" y="185" width="100" height="35" class="box" rx="5"/>
+  <text x="250" y="202" class="text">电影管理</text>
+  <rect x="320" y="185" width="100" height="35" class="box" rx="5"/>
+  <text x="370" y="202" class="text">场次管理</text>
+  <rect x="440" y="185" width="100" height="35" class="box" rx="5"/>
+  <text x="490" y="202" class="text">订单处理</text>
+  
+  <line x1="300" y1="230" x2="300" y2="260" class="arrow"/>
+  
+  <!-- 数据访问层 -->
+  <rect x="50" y="270" width="500" height="70" class="layer layer3" rx="10"/>
+  <text x="300" y="290" class="text-title">数据访问层（ADO.NET）</text>
+  <rect x="150" y="305" width="130" height="30" class="box" rx="5"/>
+  <text x="215" y="320" class="text">DBHelper类</text>
+  <rect x="320" y="305" width="130" height="30" class="box" rx="5"/>
+  <text x="385" y="320" class="text">SQL操作</text>
+  
+  <line x1="300" y1="340" x2="300" y2="370" class="arrow"/>
+  
+  <!-- 数据层 -->
+  <rect x="50" y="380" width="500" height="60" class="layer layer4" rx="10"/>
+  <text x="300" y="400" class="text-title">数据层（SQL Server）</text>
+  <rect x="150" y="410" width="80" height="25" class="box" rx="3"/>
+  <text x="190" y="422" class="text" font-size="11">Users</text>
+  <rect x="250" y="410" width="80" height="25" class="box" rx="3"/>
+  <text x="290" y="422" class="text" font-size="11">Movies</text>
+  <rect x="350" y="410" width="80" height="25" class="box" rx="3"/>
+  <text x="390" y="422" class="text" font-size="11">Shows</text>
+  <rect x="450" y="410" width="80" height="25" class="box" rx="3"/>
+  <text x="490" y="422" class="text" font-size="11">Orders</text>
+</svg>

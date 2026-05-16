@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+  <defs>
+    <style>
+      .lane { fill: none; stroke: #333; stroke-width: 1; }
+      .lane-header { fill: #E3F2FD; stroke: #1565C0; stroke-width: 2; }
+      .start-end { fill: #FFCDD2; stroke: #C62828; stroke-width: 2; }
+      .process { fill: #BBDEFB; stroke: #1565C0; stroke-width: 2; }
+      .decision { fill: #FFF9C4; stroke: #F9A825; stroke-width: 2; }
+      .text { font-family: SimHei, Arial; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+      .text-header { font-family: SimHei, Arial; font-size: 14px; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .line { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- 泳道 -->
+  <rect x="50" y="50" width="700" height="150" class="lane"/>
+  <rect x="50" y="200" width="700" height="150" class="lane"/>
+  <rect x="50" y="350" width="700" height="150" class="lane"/>
+  
+  <!-- 泳道标题 -->
+  <rect x="50" y="50" width="80" height="150" class="lane-header"/>
+  <text x="90" y="125" class="text-header">用户</text>
+  
+  <rect x="50" y="200" width="80" height="150" class="lane-header"/>
+  <text x="90" y="275" class="text-header">系统</text>
+  
+  <rect x="50" y="350" width="80" height="150" class="lane-header"/>
+  <text x="90" y="425" class="text-header">数据库</text>
+  
+  <!-- 用户泳道内容 -->
+  <ellipse cx="180" cy="125" rx="35" ry="18" class="start-end"/>
+  <text x="180" y="125" class="text">开始</text>
+  <line x1="215" y1="125" x2="250" y2="125" class="line"/>
+  
+  <rect x="260" y="105" width="80" height="40" class="process" rx="3"/>
+  <text x="300" y="125" class="text">登录系统</text>
+  <line x1="340" y1="125" x2="380" y2="125" class="line"/>
+  
+  <rect x="390" y="105" width="80" height="40" class="process" rx="3"/>
+  <text x="430" y="125" class="text">选择电影</text>
+  <line x1="470" y1="125" x2="510" y2="125" class="line"/>
+  
+  <rect x="520" y="105" width="80" height="40" class="process" rx="3"/>
+  <text x="560" y="125" class="text">选择座位</text>
+  <line x1="600" y1="125" x2="640" y2="125" class="line"/>
+  
+  <rect x="650" y="105" width="80" height="40" class="process" rx="3"/>
+  <text x="690" y="125" class="text">确认订票</text>
+  
+  <!-- 系统泳道内容 -->
+  <line x1="300" y1="145" x2="300" y2="235" class="line"/>
+  <rect x="260" y="255" width="80" height="40" class="process" rx="3"/>
+  <text x="300" y="275" class="text">验证用户</text>
+  <line x1="340" y1="275" x2="380" y2="275" class="line"/>
+  
+  <polygon points="430,245 470,275 430,305 390,275" class="decision"/>
+  <text x="430" y="275" class="text">验证?</text>
+  <line x1="470" y1="275" x2="510" y2="275" class="line"/>
+  <text x="490" y="265" class="text">是</text>
+  
+  <rect x="520" y="255" width="80" height="40" class="process" rx="3"/>
+  <text x="560" y="275" class="text">显示座位</text>
+  <line x1="560" y1="145" x2="560" y2="255" class="line"/>
+  
+  <line x1="690" y1="145" x2="690" y2="255" class="line"/>
+  <rect x="650" y="255" width="80" height="40" class="process" rx="3"/>
+  <text x="690" y="275" class="text">生成订单</text>
+  
+  <!-- 数据库泳道内容 -->
+  <line x1="300" y1="295" x2="300" y2="405" class="line"/>
+  <rect x="260" y="405" width="80" height="40" class="process" rx="3"/>
+  <text x="300" y="425" class="text">查询用户</text>
+  <line x1="300" y1="405" x2="300" y2="295" class="line" style="marker-end: none;"/>
+  
+  <line x1="560" y1="295" x2="560" y2="405" class="line"/>
+  <rect x="520" y="405" width="80" height="40" class="process" rx="3"/>
+  <text x="560" y="425" class="text">查询座位</text>
+  
+  <line x1="690" y1="295" x2="690" y2="405" class="line"/>
+  <rect x="650" y="405" width="80" height="40" class="process" rx="3"/>
+  <text x="690" y="425" class="text">保存订单</text>
+  
+  <!-- 结束 -->
+  <ellipse cx="690" cy="540" rx="35" ry="18" class="start-end"/>
+  <text x="690" y="540" class="text">结束</text>
+  <line x1="690" y1="445" x2="690" y2="522" class="line"/>
+</svg>

@@ -1,0 +1,7 @@
+I:\2601Net\CinemaBookSystem\bin\CinemaBookSystem.dll.config
+I:\2601Net\CinemaBookSystem\bin\CinemaBookSystem.dll
+I:\2601Net\CinemaBookSystem\bin\CinemaBookSystem.pdb
+I:\2601Net\CinemaBookSystem\obj\Debug\CinemaBookSystem.csproj.AssemblyReference.cache
+I:\2601Net\CinemaBookSystem\obj\Debug\CinemaBookSystem.csproj.CoreCompileInputs.cache
+I:\2601Net\CinemaBookSystem\obj\Debug\CinemaBookSystem.dll
+I:\2601Net\CinemaBookSystem\obj\Debug\CinemaBookSystem.pdb

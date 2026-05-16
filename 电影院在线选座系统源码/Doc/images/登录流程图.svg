@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="550">
+  <defs>
+    <style>
+      .start-end { fill: #FFCDD2; stroke: #C62828; stroke-width: 2; }
+      .process { fill: #BBDEFB; stroke: #1565C0; stroke-width: 2; }
+      .decision { fill: #FFF9C4; stroke: #F9A825; stroke-width: 2; }
+      .io { fill: #C8E6C9; stroke: #2E7D32; stroke-width: 2; }
+      .text { font-family: SimHei, Arial; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+      .line { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- 开始 -->
+  <ellipse cx="200" cy="30" rx="50" ry="20" class="start-end"/>
+  <text x="200" y="30" class="text">开始</text>
+  <line x1="200" y1="50" x2="200" y2="70" class="line"/>
+  
+  <!-- 打开登录页面 -->
+  <rect x="120" y="80" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="100" class="text">打开登录页面</text>
+  <line x1="200" y1="120" x2="200" y2="140" class="line"/>
+  
+  <!-- 输入用户名密码 -->
+  <polygon points="120,180 200,150 280,180 200,210" class="io"/>
+  <text x="200" y="180" class="text">输入用户名密码</text>
+  <line x1="200" y1="210" x2="200" y2="230" class="line"/>
+  
+  <!-- 点击登录 -->
+  <rect x="120" y="240" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="260" class="text">点击登录按钮</text>
+  <line x1="200" y1="280" x2="200" y2="300" class="line"/>
+  
+  <!-- 判断是否为空 -->
+  <polygon points="200,310 280,350 200,390 120,350" class="decision"/>
+  <text x="200" y="350" class="text">输入为空?</text>
+  <line x1="120" y1="350" x2="60" y2="350" class="line"/>
+  <line x1="60" y1="350" x2="60" y2="180" class="line"/>
+  <line x1="60" y1="180" x2="120" y2="180" class="line"/>
+  <text x="90" y="340" class="text">是</text>
+  <line x1="200" y1="390" x2="200" y2="410" class="line"/>
+  <text x="210" y="400" class="text">否</text>
+  
+  <!-- 验证用户信息 -->
+  <rect x="120" y="420" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="440" class="text">验证用户信息</text>
+  <line x1="280" y1="440" x2="320" y2="440" class="line"/>
+  
+  <!-- 判断验证结果 -->
+  <polygon points="320,400 380,440 320,480 260,440" class="decision" transform="translate(20,0)"/>
+  <text x="340" y="440" class="text">验证</text>
+  <text x="340" y="455" class="text">成功?</text>
+  
+  <!-- 验证失败 -->
+  <line x1="340" y1="400" x2="340" y2="180" class="line"/>
+  <line x1="340" y1="180" x2="280" y2="180" class="line"/>
+  <text x="350" y="300" class="text">否</text>
+  
+  <!-- 验证成功 -->
+  <line x1="340" y1="480" x2="340" y2="510" class="line"/>
+  <text x="350" y="495" class="text">是</text>
+  
+  <!-- 跳转首页 -->
+  <rect x="260" y="510" width="160" height="40" class="process" rx="5"/>
+  <text x="340" y="530" class="text">跳转系统首页</text>
+  
+  <!-- 结束 -->
+  <ellipse cx="200" cy="530" rx="50" ry="20" class="start-end"/>
+  <text x="200" y="530" class="text">结束</text>
+  <line x1="260" y1="530" x2="250" y2="530" class="line"/>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="650">
+  <defs>
+    <style>
+      .start-end { fill: #FFCDD2; stroke: #C62828; stroke-width: 2; }
+      .process { fill: #BBDEFB; stroke: #1565C0; stroke-width: 2; }
+      .decision { fill: #FFF9C4; stroke: #F9A825; stroke-width: 2; }
+      .io { fill: #C8E6C9; stroke: #2E7D32; stroke-width: 2; }
+      .text { font-family: SimHei, Arial; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+      .line { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- 开始 -->
+  <ellipse cx="200" cy="30" rx="50" ry="20" class="start-end"/>
+  <text x="200" y="30" class="text">开始</text>
+  <line x1="200" y1="50" x2="200" y2="70" class="line"/>
+  
+  <!-- 选择电影 -->
+  <rect x="120" y="80" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="100" class="text">选择电影</text>
+  <line x1="200" y1="120" x2="200" y2="140" class="line"/>
+  
+  <!-- 选择场次 -->
+  <rect x="120" y="150" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="170" class="text">选择场次</text>
+  <line x1="200" y1="190" x2="200" y2="210" class="line"/>
+  
+  <!-- 显示座位图 -->
+  <rect x="120" y="220" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="240" class="text">显示座位图</text>
+  <line x1="200" y1="260" x2="200" y2="280" class="line"/>
+  
+  <!-- 选择座位 -->
+  <polygon points="120,320 200,290 280,320 200,350" class="io"/>
+  <text x="200" y="320" class="text">选择座位</text>
+  <line x1="200" y1="350" x2="200" y2="370" class="line"/>
+  
+  <!-- 判断座位是否可用 -->
+  <polygon points="200,380 280,420 200,460 120,420" class="decision"/>
+  <text x="200" y="415" class="text">座位</text>
+  <text x="200" y="430" class="text">可用?</text>
+  <line x1="120" y1="420" x2="50" y2="420" class="line"/>
+  <line x1="50" y1="420" x2="50" y2="320" class="line"/>
+  <line x1="50" y1="320" x2="120" y2="320" class="line"/>
+  <text x="85" y="410" class="text">否</text>
+  <line x1="200" y1="460" x2="200" y2="480" class="line"/>
+  <text x="210" y="470" class="text">是</text>
+  
+  <!-- 输入订票信息 -->
+  <polygon points="120,520 200,490 280,520 200,550" class="io"/>
+  <text x="200" y="520" class="text">输入姓名电话</text>
+  <line x1="200" y1="550" x2="200" y2="570" class="line"/>
+  
+  <!-- 确认订票 -->
+  <rect x="120" y="580" width="160" height="40" class="process" rx="5"/>
+  <text x="200" y="600" class="text">确认订票，保存订单</text>
+  <line x1="280" y1="600" x2="340" y2="600" class="line"/>
+  
+  <!-- 结束 -->
+  <ellipse cx="390" cy="600" rx="50" ry="20" class="start-end"/>
+  <text x="390" y="600" class="text">结束</text>
+</svg>

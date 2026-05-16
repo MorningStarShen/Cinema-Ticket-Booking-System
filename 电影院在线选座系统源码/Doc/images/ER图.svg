@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650">
+  <defs>
+    <style>
+      .entity { fill: #BBDEFB; stroke: #1565C0; stroke-width: 2; }
+      .attr { fill: #FFF9C4; stroke: #F9A825; stroke-width: 1.5; }
+      .attr-key { fill: #FFCC80; stroke: #EF6C00; stroke-width: 2; }
+      .relation { fill: #C8E6C9; stroke: #2E7D32; stroke-width: 2; }
+      .text { font-family: SimHei, Arial; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+      .text-rel { font-family: SimHei, Arial; font-size: 11px; text-anchor: middle; dominant-baseline: middle; }
+      .line { stroke: #333; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+  
+  <!-- ========== 用户实体 ========== -->
+  <rect x="80" y="80" width="80" height="40" class="entity"/>
+  <text x="120" y="100" class="text">用户</text>
+  
+  <!-- 用户属性 -->
+  <ellipse cx="40" cy="30" rx="35" ry="18" class="attr-key"/>
+  <text x="40" y="30" class="text">用户ID</text>
+  <line x1="40" y1="48" x2="100" y2="80" class="line"/>
+  
+  <ellipse cx="120" cy="20" rx="35" ry="18" class="attr"/>
+  <text x="120" y="20" class="text">用户名</text>
+  <line x1="120" y1="38" x2="120" y2="80" class="line"/>
+  
+  <ellipse cx="200" cy="30" rx="30" ry="18" class="attr"/>
+  <text x="200" y="30" class="text">密码</text>
+  <line x1="200" y1="48" x2="140" y2="80" class="line"/>
+  
+  <ellipse cx="40" cy="150" rx="30" ry="18" class="attr"/>
+  <text x="40" y="150" class="text">电话</text>
+  <line x1="70" y1="150" x2="80" y2="110" class="line"/>
+  
+  <ellipse cx="200" cy="150" rx="30" ry="18" class="attr"/>
+  <text x="200" y="150" class="text">角色</text>
+  <line x1="170" y1="150" x2="160" y2="110" class="line"/>
+  
+  <!-- ========== 电影实体 ========== -->
+  <rect x="380" y="80" width="80" height="40" class="entity"/>
+  <text x="420" y="100" class="text">电影</text>
+  
+  <!-- 电影属性 -->
+  <ellipse cx="340" cy="30" rx="35" ry="18" class="attr-key"/>
+  <text x="340" y="30" class="text">电影ID</text>
+  <line x1="340" y1="48" x2="400" y2="80" class="line"/>
+  
+  <ellipse cx="420" cy="20" rx="40" ry="18" class="attr"/>
+  <text x="420" y="20" class="text">电影名称</text>
+  <line x1="420" y1="38" x2="420" y2="80" class="line"/>
+  
+  <ellipse cx="500" cy="30" rx="30" ry="18" class="attr"/>
+  <text x="500" y="30" class="text">时长</text>
+  <line x1="500" y1="48" x2="440" y2="80" class="line"/>
+  
+  <ellipse cx="500" cy="130" rx="30" ry="18" class="attr"/>
+  <text x="500" y="130" class="text">票价</text>
+  <line x1="470" y1="130" x2="460" y2="110" class="line"/>
+  
+  <!-- ========== 场次实体 ========== -->
+  <rect x="680" y="80" width="80" height="40" class="entity"/>
+  <text x="720" y="100" class="text">场次</text>
+  
+  <!-- 场次属性 -->
+  <ellipse cx="640" cy="30" rx="35" ry="18" class="attr-key"/>
+  <text x="640" y="30" class="text">场次ID</text>
+  <line x1="640" y1="48" x2="700" y2="80" class="line"/>
+  
+  <ellipse cx="720" cy="20" rx="40" ry="18" class="attr"/>
+  <text x="720" y="20" class="text">放映时间</text>
+  <line x1="720" y1="38" x2="720" y2="80" class="line"/>
+  
+  <ellipse cx="800" cy="30" rx="30" ry="18" class="attr"/>
+  <text x="800" y="30" class="text">影厅</text>
+  <line x1="800" y1="48" x2="740" y2="80" class="line"/>
+  
+  <ellipse cx="800" cy="130" rx="35" ry="18" class="attr"/>
+  <text x="800" y="130" class="text">电影ID</text>
+  <line x1="770" y1="130" x2="760" y2="110" class="line"/>
+  
+  <!-- ========== 订单实体 ========== -->
+  <rect x="380" y="350" width="80" height="40" class="entity"/>
+  <text x="420" y="370" class="text">订单</text>
+  
+  <!-- 订单属性 -->
+  <ellipse cx="280" cy="320" rx="35" ry="18" class="attr-key"/>
+  <text x="280" y="320" class="text">订单ID</text>
+  <line x1="310" y1="330" x2="380" y2="360" class="line"/>
+  
+  <ellipse cx="350" cy="280" rx="35" ry="18" class="attr"/>
+  <text x="350" y="280" class="text">场次ID</text>
+  <line x1="370" y1="295" x2="400" y2="350" class="line"/>
+  
+  <ellipse cx="490" cy="280" rx="35" ry="18" class="attr"/>
+  <text x="490" y="280" class="text">座位号</text>
+  <line x1="470" y1="295" x2="440" y2="350" class="line"/>
+  
+  <ellipse cx="560" cy="320" rx="40" ry="18" class="attr"/>
+  <text x="560" y="320" class="text">客户姓名</text>
+  <line x1="530" y1="330" x2="460" y2="360" class="line"/>
+  
+  <ellipse cx="280" cy="420" rx="30" ry="18" class="attr"/>
+  <text x="280" y="420" class="text">电话</text>
+  <line x1="310" y1="410" x2="380" y2="380" class="line"/>
+  
+  <ellipse cx="420" cy="440" rx="40" ry="18" class="attr"/>
+  <text x="420" y="440" class="text">订单时间</text>
+  <line x1="420" y1="422" x2="420" y2="390" class="line"/>
+  
+  <ellipse cx="560" cy="420" rx="30" ry="18" class="attr"/>
+  <text x="560" y="420" class="text">状态</text>
+  <line x1="530" y1="410" x2="460" y2="380" class="line"/>
+  
+  <!-- ========== 联系：电影-场次 (1:N) ========== -->
+  <polygon points="570,100 600,80 630,100 600,120" class="relation"/>
+  <text x="600" y="100" class="text-rel">包含</text>
+  <line x1="460" y1="100" x2="570" y2="100" class="line"/>
+  <line x1="630" y1="100" x2="680" y2="100" class="line"/>
+  <text x="500" y="90" class="text" font-size="11">1</text>
+  <text x="660" y="90" class="text" font-size="11">N</text>
+  
+  <!-- ========== 联系：场次-订单 (1:N) ========== -->
+  <polygon points="720,200 750,180 780,200 750,220" class="relation"/>
+  <text x="750" y="200" class="text-rel">产生</text>
+  <line x1="720" y1="120" x2="720" y2="180" class="line"/>
+  <line x1="720" y1="180" x2="720" y2="200" class="line"/>
+  <line x1="750" y1="220" x2="750" y2="280" class="line"/>
+  <line x1="750" y1="280" x2="460" y2="350" class="line"/>
+  <text x="730" y="150" class="text" font-size="11">1</text>
+  <text x="600" y="300" class="text" font-size="11">N</text>
+  
+  <!-- ========== 联系：用户-订单 (1:N) ========== -->
+  <polygon points="120,250 150,230 180,250 150,270" class="relation"/>
+  <text x="150" y="250" class="text-rel">下单</text>
+  <line x1="120" y1="120" x2="120" y2="230" class="line"/>
+  <line x1="120" y1="230" x2="120" y2="250" class="line"/>
+  <line x1="180" y1="250" x2="250" y2="250" class="line"/>
+  <line x1="250" y1="250" x2="380" y2="360" class="line"/>
+  <text x="110" y="180" class="text" font-size="11">1</text>
+  <text x="300" y="290" class="text" font-size="11">N</text>
+  
+  <!-- 图例 -->
+  <rect x="30" y="520" width="200" height="110" fill="#f5f5f5" stroke="#999" rx="5"/>
+  <text x="130" y="540" class="text" font-size="13" font-weight="bold">图例说明</text>
+  
+  <rect x="50" y="555" width="40" height="20" class="entity"/>
+  <text x="130" y="565" class="text" font-size="11" text-anchor="start">实体（矩形）</text>
+  
+  <ellipse cx="70" cy="590" rx="20" ry="10" class="attr"/>
+  <text x="130" y="590" class="text" font-size="11" text-anchor="start">属性（椭圆）</text>
+  
+  <polygon points="50,615 70,605 90,615 70,625" class="relation"/>
+  <text x="130" y="615" class="text" font-size="11" text-anchor="start">联系（菱形）</text>
+</svg>
